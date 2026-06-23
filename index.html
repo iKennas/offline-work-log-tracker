@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Work Log Tracker</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <h1>Work Log</h1>
+        <span id="sync-status" class="badge">offline</span>
+      </header>
+      <form id="log-form">
+        <input id="task" placeholder="What did you work on?" required />
+        <input id="minutes" type="number" min="1" placeholder="Minutes" required />
+        <button type="submit">Log entry</button>
+      </form>
+      <ul id="entries"></ul>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
